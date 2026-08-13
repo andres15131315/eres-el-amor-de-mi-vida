@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Karina ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            font-family: Georgia, "Times New Roman", serif;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* Corazones flotando */
+        .corazon {
+            position: fixed;
+            bottom: -50px;
+
+            font-size: 22px;
+            opacity: 0;
+
+            animation: subir 7s linear infinite;
+        }
+
+        .corazon:nth-child(1) {
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .corazon:nth-child(2) {
+            left: 30%;
+            animation-delay: 2s;
+        }
+
+        .corazon:nth-child(3) {
+            left: 55%;
+            animation-delay: 4s;
+        }
+
+        .corazon:nth-child(4) {
+            left: 80%;
+            animation-delay: 1s;
+        }
+
+        @keyframes subir {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 0;
+            }
+
+            20% {
+                opacity: 0.8;
+            }
+
+            100% {
+                transform: translateY(-110vh) scale(1.5);
+                opacity: 0;
+            }
+        }
+
+        /* Carta */
+        .carta {
+            width: 100%;
+            max-width: 520px;
+
+            background: rgba(255, 255, 255, 0.97);
+
+            padding: 30px 25px;
+
+            border-radius: 25px;
+
+            box-shadow:
+                0 20px 50px rgba(0, 0, 0, 0.25);
+
+            animation: aparecer 1.2s ease;
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Corazón principal */
+        .corazon-principal {
+            text-align: center;
+            font-size: 55px;
+
+            margin-bottom: 5px;
+
+            animation: latido 1.3s infinite;
+        }
+
+        @keyframes latido {
+            0%, 100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.15);
+            }
+        }
+
+        /* Título */
+        h1 {
+            text-align: center;
+
+            color: #e63963;
+
+            font-size: 30px;
+
+            margin-bottom: 5px;
+        }
+
+        .subtitulo {
+            text-align: center;
+
+            color: #888;
+
+            font-size: 14px;
+
+            margin-bottom: 25px;
+        }
+
+        /* Texto */
+        .texto {
+            color: #333;
+
+            font-size: 17px;
+
+            line-height: 1.8;
+
+            text-align: justify;
+        }
+
+        .texto p {
+            margin-bottom: 18px;
+        }
+
+        .destacado {
+            color: #e63963;
+
+            font-weight: bold;
+
+            text-align: center;
+
+            font-size: 18px;
+        }
+
+        /* Firma */
+        .firma {
+            text-align: center;
+
+            margin-top: 30px;
+
+            color: #666;
+
+            font-size: 16px;
+        }
+
+        .firma strong {
+            display: block;
+
+            color: #e63963;
+
+            font-size: 25px;
+
+            margin-top: 8px;
+        }
+
+        /* Celulares pequeños */
+        @media (max-width: 480px) {
+
+            body {
+                padding: 12px;
+            }
+
+            .carta {
+                padding: 25px 19px;
+                border-radius: 22px;
+            }
+
+            h1 {
+                font-size: 27px;
+            }
+
+            .texto {
+                font-size: 16px;
+                line-height: 1.75;
+            }
+
+            .corazon-principal {
+                font-size: 48px;
+            }
+        }
+.snoopy {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.snoopy img {
+    width: 180px;
+    max-width: 70%;
+    border-radius: 15px;
+    animation: flotando 3s ease-in-out infinite;
+}
+
+@keyframes flotando {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- Corazones -->
+    <div class="corazon">❤️</div>
+    <div class="corazon">💕</div>
+    <div class="corazon">💗</div>
+    <div class="corazon">❤️</div>
+
+
+    <!-- CARTA -->
+    <div class="carta">
+<div class="snoopy">
+    <img 
+        src="https://bbdesignsss.com/cdn/shop/files/757A2F82-A88D-4D4F-9D2C-C0E00DE0E4F3.jpg?v=1735584281&width=1445"
+        alt="Snoopy con corazón">
+</div>
+        <div class="corazon-principal">
+            ❤️
+        </div>
+
+        <h1>Para Karina</h1>
+
+        <div class="subtitulo">
+            Desde lo más profundo de mi corazón
+        </div>
+
+
+        <div class="texto">
+
+            <p>
+                Karina, quiero empezar diciéndote algo que quizás
+                muchas veces no he sabido expresar de la mejor manera:
+                <strong>perdón.</strong>
+            </p>
+
+            <p>
+                Perdón por mis actitudes, por las veces que he reaccionado
+                mal y por las ocasiones en las que quizás te he lastimado.
+                Sé que no soy perfecto, pero quiero aprender de mis errores
+                y demostrarte con hechos que puedo ser mejor para ti.
+            </p>
+
+            <p class="destacado">
+                Tú eres una de las personas más importantes de mi vida.
+            </p>
+
+            <p>
+                ¿Recuerdas la primera vez que nos vimos, en tu bautizo?
+                Yo nunca voy a olvidar ese día. Lo llevo en el alma,
+                porque fue ese momento en el que, sin saber todo lo que
+                vendría después, conocí a la mujer que terminaría
+                enamorándome con una mirada y una sonrisa.
+            </p>
+
+            <p>
+                Desde ese día, poco a poco, fuiste amarrando mi corazón
+                al tuyo. Y aunque hemos tenido momentos difíciles,
+                quiero que sepas que mis malas actitudes nunca han
+                cambiado lo que siento por ti.
+            </p>
+
+            <p class="destacado">
+                A pesar de todo, sigues siendo la mujer que me enamoró
+                desde aquella primera mirada. ❤️
+            </p>
+
+            <p>
+                Te amo, Karina. Y espero poder demostrarte cada día
+                que lo que siento por ti es verdadero.
+            </p>
+
+        </div>
+
+
+        <div class="firma">
+
+            Con todo mi corazón,
+
+            <strong>
+                Andrés ❤️
+            </strong>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+```
